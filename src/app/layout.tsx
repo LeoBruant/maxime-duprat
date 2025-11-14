@@ -9,8 +9,7 @@ import { getAge } from '@/lib/getAge'
 export const metadata: Metadata = {
   title: {
     template: '%s - Maxime Duprat',
-    default:
-      'Maxime Duprat - Réalisateur, monteur, et technicien de l’image et de la lumière',
+    default: 'Maxime Duprat - Réalisateur / Scénariste',
   },
   description: `Je m’appelle Maxime Duprat, j’ai ${getAge()} ans et je rêve de Cinéma !`,
   alternates: {
